@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202523">
+  <meta name="description" content="113 — студия маникюра. Мастер маникюра Наталия, посёлок Игра.">
+  <title>113 — мастер маникюра Наталия</title>
+  <style>
+    :root {
+      --bg: #202523;
+      --panel: #292f2c;
+      --text: #f2f3ef;
+      --muted: #aab4ad;
+      --green: #176b50;
+      --green-light: #8eae99;
+      --line: rgba(220,235,224,.14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 82% 18%, rgba(35,104,77,.24), transparent 38%),
+        radial-gradient(ellipse at 12% 85%, rgba(76,99,76,.13), transparent 34%),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+    }
+    .wrap { width: min(1120px, calc(100% - 44px)); margin: 0 auto; }
+    header { padding: 28px 0; display: flex; justify-content: space-between; align-items: center; }
+    .brand { display:flex; align-items:center; gap:12px; letter-spacing:.16em; font-size:13px; color:var(--muted); }
+    .brand-mark { width:34px; height:34px; border:1px solid rgba(142,174,153,.65); border-radius:50%; display:grid; place-items:center; color:var(--green-light); font-size:12px; letter-spacing:0; }
+    .location { color:var(--muted); font-size:13px; }
+    main { min-height: calc(100svh - 100px); display:grid; grid-template-columns: 1.1fr .9fr; align-items:center; gap:54px; padding: 38px 0 90px; }
+    .eyebrow { color:var(--green-light); text-transform:uppercase; letter-spacing:.24em; font-size:11px; font-weight:600; }
+    h1 { margin:22px 0 12px; font-size:clamp(86px, 16vw, 174px); line-height:.82; letter-spacing:-.085em; font-weight:500; }
+    .rule { width:68px; height:2px; background:var(--green-light); margin:34px 0 26px; }
+    h2 { font-size:clamp(25px, 4vw, 39px); font-weight:400; line-height:1.18; margin:0; letter-spacing:-.035em; }
+    h2 span { color:var(--green-light); }
+    .intro { max-width:440px; color:var(--muted); line-height:1.8; font-size:15px; margin:18px 0 30px; }
+    .note { display:inline-flex; align-items:center; gap:10px; padding:13px 17px; border:1px solid var(--line); border-radius:3px; color:#dce4dd; font-size:13px; }
+    .dot { width:7px; height:7px; border-radius:50%; background:#8eae99; box-shadow:0 0 14px rgba(142,174,153,.65); }
+    .visual { min-height:490px; position:relative; display:grid; place-items:center; }
+    .orb { width:min(390px, 80vw); aspect-ratio:1; border-radius:50%; border:1px solid rgba(142,174,153,.28); position:relative; display:grid; place-items:center; }
+    .orb:before, .orb:after { content:""; position:absolute; border:1px solid rgba(142,174,153,.16); border-radius:50%; }
+    .orb:before { inset:22px; }
+    .orb:after { inset:48px; }
+    .monogram { width:58%; aspect-ratio:1; border-radius:50%; background:linear-gradient(145deg, #315c49, #1d3028 72%); display:grid; place-items:center; box-shadow:0 25px 90px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.13); color:#e4eee6; font-size:clamp(52px, 9vw, 88px); font-weight:300; letter-spacing:-.09em; }
+    .side-label { position:absolute; right:0; bottom:35px; writing-mode:vertical-rl; color:rgba(220,235,224,.45); letter-spacing:.25em; font-size:10px; text-transform:uppercase; }
+    footer { border-top:1px solid var(--line); padding:22px 0 28px; display:flex; justify-content:space-between; gap:16px; color:rgba(220,235,224,.55); font-size:11px; letter-spacing:.08em; }
+    @media (max-width:760px) {
+      .wrap { width:min(100% - 36px, 560px); }
+      header { padding:22px 0; }
+      main { grid-template-columns:1fr; gap:8px; padding:58px 0 55px; }
+      .visual { grid-row:1; min-height:260px; }
+      .orb { width:245px; }
+      .side-label { right:5px; bottom:20px; }
+      h1 { font-size:clamp(92px, 26vw, 140px); }
+      .intro { font-size:14px; }
+      footer { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><div class="brand-mark">113</div><span>NAIL STUDIO</span></div>
+      <div class="location">ПОСЁЛОК ИГРА</div>
+    </header>
+    <main>
+      <section>
+        <div class="eyebrow">Студия маникюра</div>
+        <h1>113</h1>
+        <div class="rule"></div>
+        <h2>Мастер маникюра<br><span>Наталия</span></h2>
+        <p class="intro">Эстетика в деталях, внимание к каждому штриху и забота о комфорте. Добро пожаловать в 113.</p>
+        <div class="note"><span class="dot"></span> Скоро здесь появится онлайн-запись</div>
+      </section>
+      <div class="visual" aria-label="Графический знак студии 113">
+        <div class="orb"><div class="monogram">113</div></div>
+        <div class="side-label">NAIL STUDIO · IGRA</div>
+      </div>
+    </main>
+    <footer>
+      <span>113 — СТУДИЯ МАНИКЮРА</span>
+      <span>НАТАЛИЯ · ПОСЁЛОК ИГРА</span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#263a32">
+<title>113 — Мастер маникюра Наталия</title>
+<style>
+:root{
+  --ink:#f4f1e8; --muted:#c5cec5; --green:#b7d0a6; --gold:#d8c28b;
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:#172820}
+body{
+  margin:0; min-height:100vh; color:var(--ink); overflow-x:hidden;
+  font-family:Georgia,"Times New Roman",serif;
+  background:
+    radial-gradient(ellipse at 82% 18%,rgba(128,160,103,.30),transparent 34%),
+    radial-gradient(ellipse at 12% 78%,rgba(28,91,67,.40),transparent 38%),
+    linear-gradient(132deg,#182820 0%,#30473b 36%,#263b32 66%,#111f1a 100%);
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;
+  background:linear-gradient(115deg,transparent 15%,rgba(255,255,255,.07) 48%,transparent 72%);
+}
+main{
+  min-height:100vh;position:relative;display:flex;align-items:center;
+  padding:70px clamp(24px,8vw,120px);isolation:isolate;
+}
+.content{position:relative;z-index:3;max-width:680px}
+.eyebrow{
+  color:#d5c99f;text-transform:uppercase;letter-spacing:.34em;
+  font:11px/1.5 Arial,sans-serif;margin:0 0 25px;
+}
+.brand{
+  width:min(390px,78vw);height:160px;margin:0 0 20px;display:block;
+  filter:drop-shadow(0 10px 24px rgba(0,0,0,.24));
+}
+h1{
+  font-size:clamp(34px,5.2vw,64px);font-weight:400;line-height:1.05;
+  letter-spacing:-.035em;margin:8px 0 16px;
+}
+.subtitle{
+  font:14px/1.8 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;
+  color:#d1dbd0;margin:0 0 34px;
+}
+.rule{width:82px;height:1px;background:linear-gradient(90deg,#d9c58f,transparent);margin:0 0 24px}
+.note{
+  display:inline-flex;align-items:center;gap:12px;color:#e3e7dd;
+  font:12px/1.5 Arial,sans-serif;letter-spacing:.08em;
+  padding:13px 18px;border:1px solid rgba(220,228,211,.25);
+  border-radius:40px;background:rgba(9,24,17,.22);backdrop-filter:blur(8px);
+}
+.note:before{content:"";width:6px;height:6px;border-radius:50%;background:#c9d6a5;box-shadow:0 0 12px #c9d6a5}
+.notes{display:flex;flex-wrap:wrap;gap:12px}
+.tree-wrap{
+  position:absolute;z-index:2;right:clamp(10px,8vw,130px);bottom:0;
+  width:min(42vw,510px);height:min(88vh,760px);min-width:290px;
+  display:flex;align-items:flex-end;justify-content:center;pointer-events:none;
+  filter:drop-shadow(0 22px 24px rgba(0,0,0,.32));
+}
+.tree{width:100%;height:100%;overflow:visible}
+.tree-glow{position:absolute;inset:18% 5% 0;border-radius:50%;background:radial-gradient(ellipse,rgba(197,190,126,.13),transparent 68%);filter:blur(22px)}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.flake{position:absolute;top:-35px;color:#f5f7f1;opacity:.78;text-shadow:0 0 8px rgba(255,255,255,.5);animation:fall linear infinite}
+.f1{left:8%;font-size:13px;animation-duration:14s}
+.f2{left:23%;font-size:18px;animation-duration:19s;animation-delay:-8s}
+.f3{left:42%;font-size:10px;animation-duration:12s;animation-delay:-4s}
+.f4{left:61%;font-size:16px;animation-duration:22s;animation-delay:-12s}
+.f5{left:78%;font-size:12px;animation-duration:16s;animation-delay:-6s}
+.f6{left:92%;font-size:20px;animation-duration:24s;animation-delay:-16s}
+@keyframes fall{0%{transform:translate3d(0,-5vh,0) rotate(0);opacity:0}10%{opacity:.8}50%{transform:translate3d(35px,52vh,0) rotate(180deg)}100%{transform:translate3d(-18px,110vh,0) rotate(360deg);opacity:.1}}
+@media(max-width:720px){
+ main{align-items:flex-start;padding:64px 25px 360px}
+ .content{max-width:100%}
+ .brand{height:130px;margin-bottom:12px}
+ .tree-wrap{width:290px;height:410px;right:50%;transform:translateX(58%);min-width:0;opacity:.95}
+ h1{font-size:40px}
+ .subtitle{font-size:11px;max-width:290px}
+}
+@media(prefers-reduced-motion:reduce){.flake{animation:none;top:15%}}
+
+.site-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px;font:12px Arial,sans-serif}
+.site-nav a{color:#e8dfc3;text-decoration:none;letter-spacing:.08em;padding:10px 15px;border:1px solid rgba(220,228,211,.25);border-radius:30px;background:rgba(9,24,17,.22);transition:.2s}
+.site-nav a:hover,.site-nav a[aria-current="page"]{background:rgba(216,194,139,.14);border-color:rgba(216,194,139,.65)}
+
+</style>
+</head>
+<body>
+<div class="snow" aria-hidden="true">
+  <span class="flake f1">❄</span><span class="flake f2">✧</span>
+  <span class="flake f3">❅</span><span class="flake f4">❆</span>
+  <span class="flake f5">✼</span><span class="flake f6">❄</span>
+</div>
+<main>
+  <section class="content">
+    <nav class="site-nav" aria-label="Основная навигация"><a href="index.html" aria-current="page">Главная</a><a href="services.html">Услуги и цены</a></nav>
+    <p class="eyebrow">Студия красоты · посёлок Игра</p>
+    <svg class="brand" viewBox="0 0 420 170" role="img" aria-label="Логотип 113">
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f0e2b8"/><stop offset=".48" stop-color="#c5a96d"/><stop offset="1" stop-color="#f2e4bd"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke="url(#gold)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M75 132 L75 35 L45 55 M75 35 L105 35"/>
+        <path d="M147 132 L147 35 L117 55 M147 35 L177 35"/>
+        <path d="M214 35 C247 13 278 28 270 57 C266 73 249 81 230 84 C255 82 282 91 282 112 C282 143 242 151 213 130"/>
+        <path d="M94 132 C128 151 173 148 201 127 C221 112 228 91 216 72 C206 57 190 49 173 48"/>
+        <path d="M105 35 C126 15 163 16 183 32 C205 50 207 79 190 101 C170 128 133 139 105 132"/>
+      </g>
+      <text x="310" y="115" fill="url(#gold)" font-size="17" letter-spacing="5" font-family="Arial,sans-serif">STUDIO</text>
+      <path d="M310 128h78" stroke="#cdb77f" stroke-width="1" opacity=".8"/>
+    </svg>
+    <h1>Мастер маникюра<br>Наталия</h1>
+    <p class="subtitle">Уход · эстетика · внимание к деталям</p>
+    <div class="rule"></div>
+    <div class="notes">
+      <div class="note">Онлайн-запись скоро появится</div>
+      <div class="note">Фотографий пока нет</div>
+    </div>
+  </section>
+
+  <div class="tree-wrap" aria-hidden="true">
+    <div class="tree-glow"></div>
+    <svg class="tree" viewBox="0 0 520 760">
+      <defs>
+        <linearGradient id="needles" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#52795a"/><stop offset=".42" stop-color="#244b38"/><stop offset="1" stop-color="#102c22"/>
+        </linearGradient>
+        <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+          <stop stop-color="#8ba47a" stop-opacity=".85"/><stop offset=".5" stop-color="#d0d5a0" stop-opacity=".08"/><stop offset="1" stop-color="#071b13" stop-opacity=".7"/>
+        </linearGradient>
+        <radialGradient id="bauble"><stop offset="0" stop-color="#fff1c8"/><stop offset=".28" stop-color="#d8bd78"/><stop offset="1" stop-color="#80633b"/></radialGradient>
+        <filter id="light"><feGaussianBlur stdDeviation="4"/></filter>
+      </defs>
+      <!-- trunk -->
+      <path d="M246 710 Q263 610 257 500 L286 500 Q278 630 300 710Z" fill="#624b32"/>
+      <!-- layered, curved boughs -->
+      <g fill="url(#needles)" stroke="url(#edge)" stroke-width="2">
+        <path d="M260 34 C235 76 211 115 195 155 C214 146 235 136 255 124 C278 143 304 154 329 160 C308 119 286 77 260 34Z"/>
+        <path d="M260 104 C213 147 165 205 123 267 C167 252 210 239 255 212 C300 241 348 260 397 275 C353 207 306 145 260 104Z"/>
+        <path d="M260 190 C196 245 126 316 66 395 C129 376 191 357 255 323 C318 359 390 381 455 400 C394 318 327 247 260 190Z"/>
+        <path d="M260 287 C180 349 103 431 28 526 C111 506 188 479 255 441 C325 480 405 508 492 528 C417 430 340 350 260 287Z"/>
+        <path d="M260 398 C190 460 124 532 66 615 C131 598 198 576 258 543 C318 578 385 600 453 616 C395 534 327 462 260 398Z"/>
+        <path d="M260 505 C208 558 162 621 122 686 C171 671 217 653 260 630 C304 654 352 672 401 687 C358 621 311 559 260 505Z"/>
+      </g>
+      <!-- delicate branch highlights -->
+      <g fill="none" stroke="#91aa7c" stroke-linecap="round" opacity=".34">
+        <path d="M255 64L230 125 M260 145L174 240 M260 224L104 365 M260 340L65 490 M260 455L105 580 M260 565L160 660" stroke-width="3"/>
+        <path d="M267 126L302 145 M268 220L367 260 M268 332L430 382 M267 450L466 505 M267 560L420 600" stroke-width="2"/>
+      </g>
+      <!-- warm string lights -->
+      <path d="M245 145 C310 192 190 253 275 302 C365 355 167 411 270 465 C365 515 193 568 270 625" fill="none" stroke="#d7bd77" stroke-width="2" opacity=".7"/>
+      <g fill="#ffe8a6" filter="url(#light)" opacity=".8">
+        <circle cx="248" cy="155" r="8"/><circle cx="298" cy="198" r="7"/><circle cx="225" cy="248" r="7"/>
+        <circle cx="303" cy="305" r="8"/><circle cx="220" cy="365" r="7"/><circle cx="290" cy="420" r="8"/>
+        <circle cx="232" cy="478" r="7"/><circle cx="310" cy="535" r="8"/><circle cx="242" cy="590" r="7"/>
+      </g>
+      <g fill="#ffe7a2">
+        <circle cx="248" cy="155" r="3"/><circle cx="298" cy="198" r="3"/><circle cx="225" cy="248" r="3"/>
+        <circle cx="303" cy="305" r="3"/><circle cx="220" cy="365" r="3"/><circle cx="290" cy="420" r="3"/>
+        <circle cx="232" cy="478" r="3"/><circle cx="310" cy="535" r="3"/><circle cx="242" cy="590" r="3"/>
+      </g>
+      <!-- ornaments -->
+      <g stroke="#d9c38b" stroke-width="1.5">
+        <path d="M184 242v13 M351 272v13 M111 388v13 M405 405v13 M159 512v13 M364 558v13" />
+        <circle cx="184" cy="263" r="10" fill="url(#bauble)"/>
+        <circle cx="351" cy="293" r="11" fill="#9b3f36"/>
+        <circle cx="111" cy="409" r="12" fill="#b18c4c"/>
+        <circle cx="405" cy="426" r="11" fill="#9b3f36"/>
+        <circle cx="159" cy="533" r="10" fill="#9b3f36"/>
+        <circle cx="364" cy="579" r="12" fill="url(#bauble)"/>
+      </g>
+      <!-- star -->
+      <path d="M260 4 L270 25 L293 28 L276 44 L280 67 L260 55 L240 67 L244 44 L227 28 L250 25Z" fill="#e8d49a" stroke="#fff0c7" stroke-width="2"/>
+      <circle cx="260" cy="36" r="25" fill="#f3d994" opacity=".17" filter="url(#light)"/>
+    </svg>
+  </div>
+</main>
+</body>
+</html>

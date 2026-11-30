@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#263a32"><title>Услуги и цены — 113 STUDIO</title><style>
+
+:root{--ink:#f4f1e8;--gold:#d8c28b;--muted:#c5cec5}
+*{box-sizing:border-box}
+html{min-height:100%;background:#172820}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 82% 18%,rgba(128,160,103,.30),transparent 34%),radial-gradient(ellipse at 12% 78%,rgba(28,91,67,.40),transparent 38%),linear-gradient(132deg,#182820,#30473b 36%,#263b32 66%,#111f1a)}
+main{max-width:1050px;margin:0 auto;padding:44px clamp(20px,6vw,72px) 80px}
+.site-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 48px;font:12px Arial,sans-serif}
+.site-nav a{color:#e8dfc3;text-decoration:none;letter-spacing:.08em;padding:10px 15px;border:1px solid rgba(220,228,211,.25);border-radius:30px;background:rgba(9,24,17,.22)}
+.site-nav a:hover,.site-nav a[aria-current=page]{background:rgba(216,194,139,.14);border-color:rgba(216,194,139,.65)}
+.eyebrow{color:#d5c99f;text-transform:uppercase;letter-spacing:.34em;font:11px/1.5 Arial,sans-serif;margin:0 0 18px}
+h1{font-size:clamp(38px,6vw,66px);font-weight:400;line-height:1.05;letter-spacing:-.035em;margin:0 0 16px}
+.intro{font:14px/1.8 Arial,sans-serif;color:#d1dbd0;max-width:620px;margin:0 0 34px}
+.rule{width:82px;height:1px;background:linear-gradient(90deg,#d9c58f,transparent);margin:0 0 34px}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.flake{position:absolute;top:-35px;color:#f5f7f1;opacity:.7;animation:fall linear infinite}
+.f1{left:8%;animation:fall 14s linear infinite}.f2{left:23%;animation:fall 19s linear infinite -8s}.f3{left:42%;animation:fall 12s linear infinite -4s}.f4{left:78%;animation:fall 16s linear infinite -6s}
+@keyframes fall{0%{transform:translateY(-5vh);opacity:0}10%{opacity:.8}100%{transform:translateY(110vh);opacity:.1}}
+@media(prefers-reduced-motion:reduce){.flake{animation:none;top:15%}}
+
+.service-list{display:grid;gap:0;border:1px solid #dce4d13d;border-radius:18px;overflow:hidden;background:#09181145}
+.service-group{padding:23px 26px 8px}.service-group h2{font-size:21px;font-weight:400;color:#e3d2a4;margin:0 0 12px}
+.service{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:13px 0;border-bottom:1px dotted #dce4d140;font:14px/1.5 Arial,sans-serif}
+.service:last-child{border:0}.price{white-space:nowrap;color:#e3d2a4}
+.notice{margin-top:24px;padding:17px 20px;border:1px solid #dce4d140;border-radius:14px;font:12px/1.7 Arial,sans-serif;color:#dce4d5}
+.notice a{color:#e3d2a4}
+@media(max-width:640px){main{padding-top:28px}.service-group{padding:19px 17px 6px}.service{font-size:12px;gap:8px}.price{font-size:13px}}
+</style></head><body>
+<div class="snow" aria-hidden="true"><span class="flake f1">❄</span><span class="flake f2">✧</span><span class="flake f3">❅</span><span class="flake f4">❆</span></div>
+<main><nav class="site-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="services.html" aria-current="page">Услуги и цены</a><a href="booking.html">Онлайн-запись</a></nav>
+<p class="eyebrow">113 STUDIO · Наталия</p><h1>Услуги и цены</h1><p class="intro">Красота в деталях, бережный уход и внимание к каждой мелочи.</p><div class="rule"></div>
+<section class="service-list" aria-label="Прайс-лист">
+<div class="service-group"><h2>Маникюр</h2>
+<div class="service"><span>Аппаратный маникюр женский</span><span class="price">700 ₽</span></div>
+<div class="service"><span>Аппаратный маникюр мужской</span><span class="price">1 100 ₽</span></div>
+<div class="service"><span>Маникюр с покрытием гель-лак</span><span class="price">1 400 ₽</span></div>
+<div class="service"><span>Наращивание ногтей</span><span class="price">от 2 200 ₽</span></div></div>
+<div class="service-group"><h2>Педикюр</h2>
+<div class="service"><span>Педикюр гигиенический</span><span class="price">1 300 ₽</span></div>
+<div class="service"><span>Педикюр с гель-лаком</span><span class="price">1 700 ₽</span></div>
+<div class="service"><span>Педикюр (пальцы) + гель-лак</span><span class="price">1 400 ₽</span></div>
+<div class="service"><span>Педикюр мужской</span><span class="price">1 500 ₽</span></div></div>
+<div class="service-group"><h2>Дополнительно</h2><div class="service"><span>Снятие гель-лака</span><span class="price">300 ₽</span></div></div>
+</section>
+<div class="notice">Стоимость указана в рублях. Для записи выберите удобную дату и время. <a href="booking.html">Оставить заявку</a>.</div>
+</main></body></html>
